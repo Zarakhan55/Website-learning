@@ -2,32 +2,10 @@
    RESPONSIVE OVERRIDES
    ============================================================ */
 
-/* ---------- 1400px ---------- */
-@media (max-width: 1400px) {
-    .navbar {
-        padding: 0 80px;
-    }
-    .container-content {
-        padding: 40px 80px;
-    }
-    .right-content {
-        width: 480px;
-        height: 520px;
-    }
-    .card1 {
-        left: -60px;
-    }
-    .card2 {
-        right: -30px;
-    }
-    .card3 {
-        left: -40px;
-    }
-}
-
+/* 
 /* ---------- 1200px ---------- */
-@media (max-width: 1200px) {
-    .navbar {
+/* @media (max-width: 1200px) { */
+    /* .navbar {
         padding: 0 60px;
     }
     .container-content {
@@ -225,7 +203,7 @@
     .discussion-left {
         height: 370px;
     }
-}
+} */ 
 
 /* ---------- 992px ---------- */
 @media (max-width: 992px) {
