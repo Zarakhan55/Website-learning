@@ -4,34 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="style/style.css">
+     <link rel="stylesheet" href="style/style.css">
+        <link rel="stylesheet" href="style/responsive.css">
+
     <title>E-Learning-site</title>
 </head>
 <body>
 <!-- hero-section -->
 <section class="hero">
     <!-- navbar-start -->
-    <nav class="navbar">
+   <nav class="navbar">
+    <div class="logo">
+        <div class="diamond"></div>
+        <h1>TOTC</h1>
+    </div>
 
-        <div class="logo">
-            <div class="diamond"></div>
-            <h1>TOTC</h1>
-        </div>
+    <!-- Mobile Hamburger Toggle Button -->
+    <div class="menu-toggle" id="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+    </div>
 
-        <ul>
-            <li>Home</li>
-            <li>Courses</li>
-            <li>Careers</li>
-            <li>Blog</li>
-            <li>About Us</li>
-        </ul>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About Us</a></li>
+    </ul>
 
-        <div class="buttons">
-            <button class="login">Login</button>
-            <button class="signup">Sign Up</button>
-        </div>
-
-    </nav>
+    <div class="buttons" id="nav-buttons">
+        <button class="login">Login</button>
+        <button class="signup">Sign Up</button>
+    </div>
+</nav>
     <!-- navbar-completed -->
      <!-- content-start -->
  <div class="container-content">

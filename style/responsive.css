@@ -1,0 +1,2321 @@
+/* ============================================================
+   RESPONSIVE OVERRIDES
+   ============================================================ */
+
+/* ---------- 1400px ---------- */
+@media (max-width: 1400px) {
+    .navbar {
+        padding: 0 80px;
+    }
+    .container-content {
+        padding: 40px 80px;
+    }
+    .right-content {
+        width: 480px;
+        height: 520px;
+    }
+    .card1 {
+        left: -60px;
+    }
+    .card2 {
+        right: -30px;
+    }
+    .card3 {
+        left: -40px;
+    }
+}
+
+/* ---------- 1200px ---------- */
+@media (max-width: 1200px) {
+    .navbar {
+        padding: 0 60px;
+    }
+    .container-content {
+        padding: 30px 60px;
+    }
+    .right-content {
+        width: 420px;
+        height: 400px;
+    }
+    .card1 {
+        width: 200px;
+        height: 70px;
+        top: 160px;
+        left: -50px;
+    }
+    .card1 i {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+    .card1 h3 {
+        font-size: 17px;
+    }
+    .card1 p {
+        font-size: 13px;
+    }
+    .card2 {
+        width: 250px;
+        height: 80px;
+        top: 260px;
+        right: -20px;
+    }
+    .card2 i {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+    .card2 h3 {
+        font-size: 17px;
+    }
+    .card2 p {
+        font-size: 13px;
+    }
+    .card3 {
+        width: 280px;
+        height: 120px;
+        bottom: 10px;
+        left: -30px;
+    }
+    .card3 .profile {
+        width: 50px;
+        height: 50px;
+    }
+    .card3 h3 {
+        font-size: 17px;
+    }
+    .card3 p {
+        font-size: 13px;
+    }
+    .card3 button {
+        width: 100px;
+        height: 36px;
+        font-size: 13px;
+    }
+    .chart-icon {
+        width: 50px;
+        height: 50px;
+        top: 40px;
+        right: 0;
+    }
+    .chart-icon i {
+        font-size: 22px;
+    }
+
+    .feature-card {
+        width: 340px;
+        min-height: 340px;
+        padding: 70px 25px 35px;
+    }
+    .feature-card h3 {
+        font-size: 26px;
+    }
+    .feature-card p {
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    .totc-card {
+        width: 460px;
+        height: 340px;
+    }
+    .card-content h3 {
+        font-size: 28px;
+    }
+    .card-content a {
+        width: 200px;
+        height: 60px;
+        font-size: 17px;
+    }
+
+    .classroom-content {
+        gap: 40px;
+    }
+    .classroom-text {
+        width: 440px;
+    }
+    .classroom-text h2 {
+        font-size: 34px;
+        line-height: 48px;
+    }
+    .classroom-text p {
+        font-size: 19px;
+        line-height: 34px;
+    }
+    .classroom-image {
+        width: 560px;
+        height: 360px;
+    }
+
+    .classroom-container {
+        gap: 40px;
+    }
+    .classroom-right h2 {
+        font-size: 34px;
+    }
+
+    .tools-container {
+        gap: 40px;
+    }
+    .tools-content h2 {
+        font-size: 34px;
+    }
+    .tools-content p {
+        font-size: 19px;
+    }
+    .tools-image img {
+        width: 380px;
+    }
+
+    .assessment-container {
+        gap: 40px;
+    }
+    .assessment-right h2 {
+        font-size: 34px;
+    }
+    .assessment-right p {
+        font-size: 18px;
+    }
+    .quiz-card {
+        width: 360px;
+    }
+    .quiz-card h3 {
+        font-size: 24px;
+    }
+    .correct-icon {
+        right: 330px;
+        top: 330px;
+    }
+
+    .class-management-container {
+        gap: 40px;
+    }
+    .class-management-content h2 {
+        font-size: 36px;
+    }
+    .gradebook-card {
+        width: 440px;
+    }
+
+    .discussion-container {
+        gap: 40px;
+    }
+    .discussion-content h2 {
+        font-size: 34px;
+    }
+    .discussion-content p {
+        font-size: 19px;
+    }
+    .discussion-card {
+        width: 320px;
+        left: 50px;
+        top: 60px;
+    }
+    .back-window {
+        width: 370px;
+        height: 200px;
+    }
+    .discussion-images img {
+        width: 100px;
+        height: 100px;
+    }
+    .discussion-images {
+        gap: 30px;
+    }
+    .discussion-left {
+        height: 370px;
+    }
+}
+
+/* ---------- 992px ---------- */
+@media (max-width: 992px) {
+    .navbar {
+        padding: 0 30px;
+        height: 80px;
+    }
+    .navbar .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: #4FC5CC;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        transition: right 0.4s ease;
+        box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15);
+        padding: 40px 20px;
+    }
+    .navbar .nav-links.active {
+        right: 0;
+    }
+    .navbar .nav-links li a {
+        font-size: 22px;
+    }
+    .buttons {
+        gap: 12px;
+    }
+    .login,
+    .signup {
+        width: 100px;
+        height: 45px;
+        font-size: 16px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+
+    .container-content {
+        flex-direction: column;
+        padding: 100px 30px 40px;
+        text-align: center;
+    }
+    .left-content {
+        max-width: 100%;
+    }
+    .left-content h1 {
+        font-size: 40px;
+    }
+    .left-content p {
+        max-width: 100%;
+        font-size: 19px;
+        line-height: 32px;
+    }
+    .buttons-content {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    .right-content {
+        width: 380px;
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .card1 {
+        width: 170px;
+        height: 60px;
+        top: 140px;
+        left: -30px;
+        padding: 10px;
+    }
+    .card1 i {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+    .card1 h3 {
+        font-size: 15px;
+    }
+    .card1 p {
+        font-size: 11px;
+    }
+    .card2 {
+        width: 210px;
+        height: 70px;
+        top: 230px;
+        right: -10px;
+        padding: 10px;
+    }
+    .card2 i {
+        width: 36px;
+        height: 36px;
+        font-size: 15px;
+    }
+    .card2 h3 {
+        font-size: 15px;
+    }
+    .card2 p {
+        font-size: 11px;
+    }
+    .card3 {
+        width: 230px;
+        height: 100px;
+        bottom: 0;
+        left: -10px;
+        padding: 10px;
+    }
+    .card3 .profile {
+        width: 40px;
+        height: 40px;
+    }
+    .card3 h3 {
+        font-size: 15px;
+    }
+    .card3 p {
+        font-size: 11px;
+    }
+    .card3 button {
+        width: 80px;
+        height: 30px;
+        font-size: 11px;
+        margin-top: 6px;
+    }
+    .chart-icon {
+        width: 42px;
+        height: 42px;
+        top: 30px;
+        right: -6px;
+    }
+    .chart-icon i {
+        font-size: 18px;
+    }
+
+    .success-heading h2 {
+        font-size: 36px;
+    }
+    .stat-box h3 {
+        font-size: 56px;
+    }
+    .stat-box span {
+        font-size: 22px;
+    }
+
+    .section-title h2 {
+        font-size: 34px;
+    }
+    .section-title p {
+        font-size: 18px;
+        margin: 20px auto 60px;
+    }
+    .feature-cards {
+        flex-wrap: wrap;
+        gap: 60px 30px;
+    }
+    .feature-card {
+        width: 320px;
+        min-height: 310px;
+        padding: 60px 20px 30px;
+    }
+    .feature-card h3 {
+        font-size: 22px;
+        line-height: 34px;
+    }
+    .feature-card p {
+        font-size: 15px;
+        line-height: 28px;
+    }
+    .icon {
+        width: 74px;
+        height: 74px;
+        top: -37px;
+    }
+    .icon i {
+        font-size: 28px;
+    }
+
+    .totc-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .totc-card {
+        width: 100%;
+        max-width: 560px;
+        height: 340px;
+    }
+
+    .classroom-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 50px;
+    }
+    .classroom-text {
+        width: 100%;
+        max-width: 520px;
+    }
+    .classroom-text::before {
+        display: none;
+    }
+    .classroom-text h2 {
+        font-size: 32px;
+        line-height: 44px;
+    }
+    .classroom-text p {
+        font-size: 18px;
+        line-height: 32px;
+    }
+    .classroom-image {
+        width: 100%;
+        max-width: 600px;
+        height: 340px;
+    }
+    .shape1,
+    .shape2 {
+        width: 80px;
+        height: 80px;
+    }
+    .shape1 {
+        left: -10px;
+        top: -10px;
+    }
+    .shape2 {
+        right: -10px;
+        bottom: -10px;
+    }
+    .classroom-image .play-btn {
+        width: 72px;
+        height: 72px;
+    }
+    .classroom-image .play-btn i {
+        font-size: 28px;
+    }
+
+    .features-heading h2 {
+        font-size: 30px;
+    }
+    .features-heading p {
+        font-size: 17px;
+    }
+
+    .classroom-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .classroom-right h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+    .classroom-right h2 br {
+        display: none;
+    }
+    .ui-feature {
+        justify-content: center;
+    }
+    .ui-feature p {
+        font-size: 16px;
+    }
+    .video-layout {
+        grid-template-columns: 140px 80px 80px;
+        grid-template-rows: 100px 80px 60px;
+        gap: 8px;
+    }
+    .green1 {
+        width: 60px;
+        height: 60px;
+        left: 15px;
+        top: -20px;
+    }
+    .purple {
+        width: 80px;
+        height: 80px;
+        right: -10px;
+        bottom: -10px;
+    }
+    .red {
+        width: 14px;
+        height: 14px;
+        left: 60%;
+        bottom: -15px;
+    }
+
+    .tools-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+    .tools-content h2 {
+        font-size: 32px;
+    }
+    .tools-content p {
+        font-size: 18px;
+        max-width: 100%;
+    }
+    .tools-content .orange-circle {
+        display: none;
+    }
+    .tools-image img {
+        width: 340px;
+    }
+    .dots {
+        width: 120px;
+        height: 120px;
+        top: 40px;
+        left: 20px;
+        background-size: 14px 14px;
+    }
+    .dot1,
+    .dot2,
+    .dot3 {
+        display: none;
+    }
+
+    .assessment-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .assessment-right {
+        text-align: center;
+    }
+    .assessment-right h2 {
+        font-size: 32px;
+    }
+    .assessment-right p {
+        max-width: 100%;
+        font-size: 18px;
+    }
+    .assessment-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .quiz-card {
+        width: 380px;
+    }
+    .answer-success {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -18px;
+    }
+    .correct-icon {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        top: auto;
+        bottom: -30px;
+    }
+    .close-icon {
+        right: 20px;
+        top: -15px;
+    }
+    .purple-circle,
+    .orange-dot,
+    .green-dot,
+    .pink-dot {
+        display: none;
+    }
+
+    .class-management-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 50px;
+    }
+    .class-management-content h2 {
+        font-size: 32px;
+    }
+    .class-management-content p {
+        max-width: 100%;
+        font-size: 18px;
+    }
+    .gradebook-card {
+        width: 100%;
+        max-width: 520px;
+    }
+    .grade-row {
+        margin: 20px 20px;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+    .line {
+        min-width: 120px;
+    }
+    .student {
+        margin-left: 0;
+    }
+    .score {
+        margin-left: 0;
+    }
+    .export-btn {
+        float: none;
+        display: block;
+        margin: 15px auto 25px;
+    }
+    .star-icon,
+    .book-icon {
+        display: none;
+    }
+
+    .discussion-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .discussion-content {
+        text-align: center;
+    }
+    .discussion-content h2 {
+        font-size: 32px;
+    }
+    .discussion-content p {
+        max-width: 100%;
+        font-size: 18px;
+    }
+    .discussion-left {
+        height: 360px;
+        display: flex;
+        justify-content: center;
+    }
+    .back-window {
+        width: 340px;
+        height: 180px;
+        position: relative;
+        top: auto;
+        left: auto;
+    }
+    .discussion-card {
+        width: 300px;
+        position: relative;
+        left: auto;
+        top: auto;
+        margin-top: -60px;
+        margin-left: 20px;
+    }
+    .discussion-icon {
+        left: -20px;
+        top: 20px;
+        width: 46px;
+        height: 46px;
+    }
+    .discussion-icon i {
+        font-size: 18px;
+    }
+    .discussion-images img {
+        width: 90px;
+        height: 90px;
+    }
+    .discussion-images {
+        gap: 20px;
+    }
+    .discussion-bottom h3 {
+        font-size: 18px;
+    }
+    .discussion-bottom button {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+    .blue-circle,
+    .orange-triangle {
+        display: none;
+    }
+
+    .hero {
+        border-bottom-left-radius: 30% 10%;
+        border-bottom-right-radius: 30% 10%;
+    }
+}
+
+/* ---------- 768px ---------- */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+        height: 72px;
+    }
+    .logo {
+        width: 120px;
+        height: 60px;
+    }
+    .logo .diamond {
+        width: 34px;
+        height: 34px;
+        top: 13px;
+    }
+    .logo h1 {
+        font-size: 26px;
+        margin-left: 12px;
+    }
+    .login,
+    .signup {
+        width: 80px;
+        height: 38px;
+        font-size: 14px;
+    }
+    .buttons {
+        gap: 8px;
+    }
+    .menu-toggle {
+        font-size: 24px;
+    }
+
+    .container-content {
+        padding: 90px 20px 30px;
+    }
+    .left-content h1 {
+        font-size: 32px;
+    }
+    .left-content p {
+        font-size: 17px;
+        line-height: 28px;
+        margin-top: 20px;
+    }
+    .buttons-content {
+        gap: 18px;
+    }
+    .left-btn {
+        width: 160px;
+        height: 56px;
+        font-size: 18px;
+    }
+    .watch-video {
+        gap: 14px;
+    }
+    .play-btn {
+        width: 56px;
+        height: 56px;
+    }
+    .play-btn i {
+        font-size: 22px;
+    }
+    .watch-video span {
+        font-size: 18px;
+    }
+
+    .right-content {
+        width: 300px;
+        height: 300px;
+    }
+    .card1 {
+        width: 140px;
+        height: 50px;
+        top: 110px;
+        left: -20px;
+        padding: 6px 10px;
+        gap: 6px;
+    }
+    .card1 i {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+    .card1 h3 {
+        font-size: 13px;
+    }
+    .card1 p {
+        font-size: 10px;
+    }
+    .card2 {
+        width: 170px;
+        height: 58px;
+        top: 190px;
+        right: -5px;
+        padding: 6px 10px;
+        gap: 6px;
+    }
+    .card2 i {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+    .card2 h3 {
+        font-size: 13px;
+    }
+    .card2 p {
+        font-size: 10px;
+    }
+    .card3 {
+        width: 180px;
+        height: 85px;
+        bottom: 0;
+        left: -5px;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+    .card3 .profile {
+        width: 34px;
+        height: 34px;
+    }
+    .card3 h3 {
+        font-size: 13px;
+    }
+    .card3 p {
+        font-size: 10px;
+    }
+    .card3 button {
+        width: 64px;
+        height: 26px;
+        font-size: 10px;
+        margin-top: 4px;
+    }
+    .chart-icon {
+        width: 36px;
+        height: 36px;
+        top: 20px;
+        right: -4px;
+        border-radius: 12px;
+    }
+    .chart-icon i {
+        font-size: 16px;
+    }
+
+    .success-section {
+        margin: 80px auto;
+        padding: 0 20px;
+    }
+    .success-heading h2 {
+        font-size: 28px;
+    }
+    .success-heading p {
+        font-size: 16px;
+        margin-bottom: 50px;
+    }
+    .success-stats {
+        flex-wrap: wrap;
+        gap: 40px;
+        justify-content: center;
+    }
+    .stat-box {
+        flex: 0 0 calc(50% - 20px);
+    }
+    .stat-box h3 {
+        font-size: 48px;
+    }
+    .stat-box span {
+        font-size: 20px;
+    }
+
+    .all-in-one {
+        margin: 80px auto;
+        padding: 0 16px;
+    }
+    .section-title h2 {
+        font-size: 28px;
+    }
+    .section-title p {
+        font-size: 16px;
+        margin: 16px auto 40px;
+        line-height: 30px;
+    }
+    .feature-card {
+        width: 280px;
+        min-height: 270px;
+        padding: 50px 16px 24px;
+    }
+    .feature-card h3 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .feature-card p {
+        font-size: 14px;
+        line-height: 26px;
+    }
+    .icon {
+        width: 64px;
+        height: 64px;
+        top: -32px;
+    }
+    .icon i {
+        font-size: 24px;
+    }
+
+    .what-is-totc {
+        margin: 80px auto;
+        padding: 0 16px;
+    }
+    .totc-card {
+        height: 280px;
+    }
+    .card-content h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .card-content a {
+        width: 170px;
+        height: 52px;
+        font-size: 15px;
+    }
+
+    .classroom {
+        padding: 80px 0;
+    }
+    .classroom-content {
+        gap: 36px;
+        padding: 0 16px;
+    }
+    .classroom-text h2 {
+        font-size: 28px;
+        line-height: 38px;
+    }
+    .classroom-text p {
+        font-size: 16px;
+        line-height: 28px;
+        margin-bottom: 25px;
+    }
+    .classroom-text a {
+        font-size: 17px;
+    }
+    .classroom-image {
+        height: 260px;
+    }
+    .classroom-image .play-btn {
+        width: 60px;
+        height: 60px;
+    }
+    .classroom-image .play-btn i {
+        font-size: 22px;
+    }
+    .shape1,
+    .shape2 {
+        width: 60px;
+        height: 60px;
+        border-radius: 16px;
+    }
+
+    .features {
+        padding: 80px 0;
+    }
+    .features-heading {
+        margin-bottom: 50px;
+    }
+    .features-heading h2 {
+        font-size: 26px;
+    }
+    .features-heading p {
+        font-size: 15px;
+    }
+
+    .classroom-container {
+        padding: 0 16px;
+        gap: 36px;
+    }
+    .classroom-right h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    .ui-feature {
+        gap: 14px;
+    }
+    .ui-feature p {
+        font-size: 15px;
+    }
+    .feature-icon {
+        width: 48px;
+        height: 48px;
+    }
+    .feature-icon i {
+        font-size: 16px;
+    }
+    .video-layout {
+        grid-template-columns: 100px 60px 60px;
+        grid-template-rows: 80px 60px 50px;
+        gap: 6px;
+    }
+    .video-buttons {
+        flex-wrap: wrap;
+    }
+    .btn-present,
+    .btn-call {
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+
+    .tools-container {
+        padding: 0 16px;
+        gap: 36px;
+    }
+    .tools-content h2 {
+        font-size: 28px;
+    }
+    .tools-content p {
+        font-size: 16px;
+    }
+    .tools-image img {
+        width: 280px;
+    }
+    .dots {
+        width: 80px;
+        height: 80px;
+        top: 25px;
+        left: 10px;
+        background-size: 10px 10px;
+    }
+
+    .assessment-container {
+        padding: 0 16px;
+        gap: 36px;
+    }
+    .assessment-right h2 {
+        font-size: 28px;
+    }
+    .assessment-right p {
+        font-size: 16px;
+    }
+    .quiz-card {
+        width: 100%;
+        max-width: 400px;
+        padding: 18px;
+    }
+    .quiz-card h3 {
+        font-size: 20px;
+        margin: 18px 0;
+    }
+    .question-tag {
+        font-size: 12px;
+        padding: 6px 16px;
+    }
+    .answer-success {
+        width: 150px;
+        padding: 12px;
+        bottom: -16px;
+        gap: 10px;
+    }
+    .check-icon {
+        width: 48px;
+        height: 40px;
+    }
+    .answer-success p {
+        font-size: 12px;
+    }
+    .close-icon {
+        width: 36px;
+        height: 36px;
+        right: 12px;
+        top: -12px;
+    }
+    .close-icon i {
+        font-size: 14px;
+    }
+    .correct-icon {
+        width: 40px;
+        height: 40px;
+        bottom: -24px;
+    }
+    .correct-icon img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .class-management-container {
+        padding: 0 16px;
+        gap: 36px;
+    }
+    .class-management-content h2 {
+        font-size: 28px;
+    }
+    .class-management-content p {
+        font-size: 16px;
+    }
+    .gradebook-card {
+        border-radius: 18px;
+    }
+    .gradebook-header {
+        height: 56px;
+        font-size: 18px;
+    }
+    .grade-row {
+        margin: 14px 14px;
+        gap: 6px;
+    }
+    .line {
+        height: 14px;
+        min-width: 80px;
+    }
+    .student {
+        width: 44px;
+        height: 44px;
+    }
+    .score {
+        padding: 6px 14px;
+        font-size: 13px;
+    }
+    .export-btn {
+        padding: 12px 30px;
+        font-size: 13px;
+    }
+
+    .discussion-container {
+        padding: 0 16px;
+        gap: 36px;
+    }
+    .discussion-content h2 {
+        font-size: 28px;
+    }
+    .discussion-content p {
+        font-size: 16px;
+    }
+    .discussion-left {
+        height: 320px;
+    }
+    .back-window {
+        width: 280px;
+        height: 150px;
+    }
+    .browser-bar {
+        padding: 10px 14px;
+    }
+    .browser-bar span {
+        width: 8px;
+        height: 8px;
+    }
+    .discussion-card {
+        width: 260px;
+        padding: 14px;
+        margin-top: -50px;
+        margin-left: 12px;
+    }
+    .discussion-icon {
+        width: 40px;
+        height: 40px;
+        left: -16px;
+        top: 16px;
+    }
+    .discussion-icon i {
+        font-size: 16px;
+    }
+    .discussion-images img {
+        width: 72px;
+        height: 72px;
+    }
+    .discussion-images {
+        gap: 14px;
+    }
+    .discussion-bottom h3 {
+        font-size: 16px;
+    }
+    .discussion-bottom p {
+        font-size: 12px;
+    }
+    .discussion-bottom button {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+}
+
+/* ---------- 576px ---------- */
+@media (max-width: 576px) {
+    .navbar {
+        padding: 0 16px;
+        height: 64px;
+    }
+    .logo {
+        width: 100px;
+        height: 50px;
+    }
+    .logo .diamond {
+        width: 28px;
+        height: 28px;
+        top: 11px;
+    }
+    .logo h1 {
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    .login,
+    .signup {
+        width: 64px;
+        height: 32px;
+        font-size: 12px;
+        border-radius: 30px;
+    }
+    .buttons {
+        gap: 6px;
+    }
+    .menu-toggle {
+        font-size: 20px;
+    }
+
+    .navbar .nav-links {
+        width: 220px;
+        gap: 18px;
+        padding: 30px 16px;
+    }
+    .navbar .nav-links li a {
+        font-size: 18px;
+    }
+
+    .container-content {
+        padding: 80px 14px 24px;
+    }
+    .left-content h1 {
+        font-size: 26px;
+    }
+    .left-content p {
+        font-size: 15px;
+        line-height: 24px;
+        margin-top: 14px;
+    }
+    .buttons-content {
+        gap: 14px;
+        margin-top: 24px;
+    }
+    .left-btn {
+        width: 130px;
+        height: 46px;
+        font-size: 15px;
+        border-radius: 40px;
+    }
+    .watch-video {
+        gap: 10px;
+    }
+    .play-btn {
+        width: 46px;
+        height: 46px;
+    }
+    .play-btn i {
+        font-size: 18px;
+        margin-left: 2px;
+    }
+    .watch-video span {
+        font-size: 15px;
+    }
+
+    .right-content {
+        width: 240px;
+        height: 280px;
+        margin-top: 24px;
+    }
+    .card1 {
+        width: 110px;
+        height: 42px;
+        top: 85px;
+        left: -12px;
+        padding: 4px 8px;
+        gap: 4px;
+        border-radius: 14px;
+    }
+    .card1 i {
+        width: 26px;
+        height: 26px;
+        font-size: 10px;
+        border-radius: 8px;
+    }
+    .card1 h3 {
+        font-size: 11px;
+    }
+    .card1 p {
+        font-size: 8px;
+    }
+    .card2 {
+        width: 130px;
+        height: 48px;
+        top: 150px;
+        right: -4px;
+        padding: 4px 8px;
+        gap: 4px;
+        border-radius: 14px;
+    }
+    .card2 i {
+        width: 24px;
+        height: 24px;
+        font-size: 10px;
+        border-radius: 8px;
+    }
+    .card2 h3 {
+        font-size: 11px;
+    }
+    .card2 p {
+        font-size: 8px;
+    }
+    .card3 {
+        width: 140px;
+        height: 68px;
+        bottom: 0;
+        left: -4px;
+        padding: 6px 8px;
+        gap: 4px;
+        border-radius: 14px;
+    }
+    .card3 .profile {
+        width: 28px;
+        height: 28px;
+    }
+    .card3 h3 {
+        font-size: 11px;
+    }
+    .card3 p {
+        font-size: 8px;
+    }
+    .card3 button {
+        width: 52px;
+        height: 20px;
+        font-size: 8px;
+        margin-top: 2px;
+        border-radius: 20px;
+    }
+    .chart-icon {
+        width: 30px;
+        height: 30px;
+        top: 14px;
+        right: -2px;
+        border-radius: 10px;
+    }
+    .chart-icon i {
+        font-size: 13px;
+    }
+
+    .success-section {
+        margin: 60px auto;
+        padding: 0 14px;
+    }
+    .success-heading h2 {
+        font-size: 22px;
+    }
+    .success-heading p {
+        font-size: 14px;
+        margin-bottom: 32px;
+    }
+    .stat-box {
+        flex: 0 0 100%;
+    }
+    .stat-box h3 {
+        font-size: 40px;
+    }
+    .stat-box span {
+        font-size: 17px;
+    }
+    .success-stats {
+        gap: 28px;
+    }
+
+    .all-in-one {
+        margin: 60px auto;
+        padding: 0 12px;
+    }
+    .section-title h2 {
+        font-size: 22px;
+    }
+    .section-title p {
+        font-size: 14px;
+        line-height: 26px;
+        margin: 12px auto 32px;
+    }
+    .feature-cards {
+        gap: 48px 16px;
+    }
+    .feature-card {
+        width: 100%;
+        max-width: 320px;
+        min-height: 230px;
+        padding: 44px 14px 20px;
+    }
+    .feature-card h3 {
+        font-size: 18px;
+        line-height: 26px;
+        margin-bottom: 14px;
+    }
+    .feature-card p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+    .icon {
+        width: 54px;
+        height: 54px;
+        top: -27px;
+    }
+    .icon i {
+        font-size: 20px;
+    }
+
+    .what-is-totc {
+        margin: 60px auto;
+        padding: 0 12px;
+    }
+    .totc-card {
+        height: 220px;
+        border-radius: 14px;
+    }
+    .card-content h3 {
+        font-size: 20px;
+        margin-bottom: 14px;
+    }
+    .card-content a {
+        width: 140px;
+        height: 44px;
+        font-size: 13px;
+        border-radius: 40px;
+    }
+
+    .classroom {
+        padding: 60px 0;
+    }
+    .classroom-content {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .classroom-text h2 {
+        font-size: 22px;
+        line-height: 32px;
+        margin-bottom: 16px;
+    }
+    .classroom-text p {
+        font-size: 14px;
+        line-height: 24px;
+        margin-bottom: 18px;
+    }
+    .classroom-text a {
+        font-size: 15px;
+    }
+    .classroom-image {
+        height: 200px;
+    }
+    .classroom-image .play-btn {
+        width: 50px;
+        height: 50px;
+    }
+    .classroom-image .play-btn i {
+        font-size: 18px;
+    }
+    .shape1,
+    .shape2 {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+    }
+
+    .features {
+        padding: 60px 0;
+    }
+    .features-heading {
+        margin-bottom: 36px;
+    }
+    .features-heading h2 {
+        font-size: 22px;
+    }
+    .features-heading p {
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    .classroom-container {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .classroom-right h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    .ui-feature {
+        gap: 12px;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .ui-feature p {
+        font-size: 14px;
+    }
+    .feature-icon {
+        width: 40px;
+        height: 40px;
+    }
+    .feature-icon i {
+        font-size: 14px;
+    }
+    .video-layout {
+        grid-template-columns: 80px 50px 50px;
+        grid-template-rows: 60px 50px 40px;
+        gap: 4px;
+    }
+    .video-buttons {
+        gap: 10px;
+        justify-content: center;
+    }
+    .btn-present,
+    .btn-call {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+    .green1,
+    .purple,
+    .red {
+        display: none;
+    }
+
+    .tools-container {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .tools-content h2 {
+        font-size: 22px;
+    }
+    .tools-content p {
+        font-size: 14px;
+    }
+    .tools-image img {
+        width: 220px;
+    }
+    .dots {
+        width: 60px;
+        height: 60px;
+        top: 15px;
+        left: 6px;
+        background-size: 8px 8px;
+    }
+
+    .assessment-container {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .assessment-right h2 {
+        font-size: 22px;
+    }
+    .assessment-right p {
+        font-size: 14px;
+    }
+    .quiz-card {
+        padding: 14px;
+        border-radius: 16px;
+    }
+    .quiz-card h3 {
+        font-size: 17px;
+        margin: 14px 0;
+    }
+    .question-tag {
+        font-size: 11px;
+        padding: 4px 12px;
+    }
+    .answer-success {
+        width: 130px;
+        padding: 10px;
+        bottom: -12px;
+        gap: 8px;
+        border-radius: 12px;
+    }
+    .check-icon {
+        width: 40px;
+        height: 34px;
+    }
+    .answer-success p {
+        font-size: 11px;
+    }
+    .close-icon {
+        width: 30px;
+        height: 30px;
+        right: 8px;
+        top: -10px;
+    }
+    .close-icon i {
+        font-size: 12px;
+    }
+    .correct-icon {
+        width: 34px;
+        height: 34px;
+        bottom: -18px;
+    }
+    .correct-icon img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .class-management-container {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .class-management-content h2 {
+        font-size: 22px;
+    }
+    .class-management-content p {
+        font-size: 14px;
+    }
+    .gradebook-card {
+        border-radius: 14px;
+    }
+    .gradebook-header {
+        height: 46px;
+        font-size: 15px;
+    }
+    .grade-row {
+        margin: 10px 10px;
+        gap: 4px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .line {
+        height: 12px;
+        min-width: 60px;
+        width: 100%;
+        max-width: 200px;
+    }
+    .student {
+        width: 36px;
+        height: 36px;
+    }
+    .score {
+        padding: 4px 10px;
+        font-size: 11px;
+        border-radius: 20px;
+    }
+    .export-btn {
+        padding: 10px 24px;
+        font-size: 12px;
+        border-radius: 30px;
+    }
+
+    .discussion-container {
+        padding: 0 12px;
+        gap: 28px;
+    }
+    .discussion-content h2 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+    .discussion-content p {
+        font-size: 14px;
+    }
+    .discussion-left {
+        height: 260px;
+    }
+    .back-window {
+        width: 220px;
+        height: 120px;
+        border-radius: 14px;
+    }
+    .browser-bar {
+        padding: 8px 10px;
+    }
+    .browser-bar span {
+        width: 6px;
+        height: 6px;
+    }
+    .discussion-card {
+        width: 200px;
+        padding: 10px;
+        margin-top: -40px;
+        margin-left: 8px;
+        border-radius: 14px;
+    }
+    .discussion-icon {
+        width: 32px;
+        height: 32px;
+        left: -12px;
+        top: 12px;
+    }
+    .discussion-icon i {
+        font-size: 13px;
+    }
+    .discussion-images img {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+    }
+    .discussion-images {
+        gap: 10px;
+    }
+    .discussion-bottom {
+        margin-top: 12px;
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+    .discussion-bottom h3 {
+        font-size: 14px;
+    }
+    .discussion-bottom p {
+        font-size: 11px;
+        margin-top: 2px;
+    }
+    .discussion-bottom button {
+        padding: 6px 12px;
+        font-size: 11px;
+        border-radius: 20px;
+    }
+
+    .hero {
+        border-bottom-left-radius: 20% 8%;
+        border-bottom-right-radius: 20% 8%;
+    }
+}
+
+/* ---------- 400px ---------- */
+@media (max-width: 400px) {
+    .navbar {
+        padding: 0 12px;
+        height: 56px;
+    }
+    .logo {
+        width: 80px;
+        height: 42px;
+    }
+    .logo .diamond {
+        width: 22px;
+        height: 22px;
+        top: 10px;
+        border-width: 2px;
+    }
+    .logo h1 {
+        font-size: 17px;
+        margin-left: 8px;
+    }
+    .login,
+    .signup {
+        width: 52px;
+        height: 28px;
+        font-size: 10px;
+        border-radius: 24px;
+    }
+    .buttons {
+        gap: 4px;
+    }
+    .menu-toggle {
+        font-size: 18px;
+    }
+
+    .navbar .nav-links {
+        width: 180px;
+        gap: 14px;
+        padding: 24px 12px;
+    }
+    .navbar .nav-links li a {
+        font-size: 15px;
+    }
+
+    .container-content {
+        padding: 72px 10px 20px;
+    }
+    .left-content h1 {
+        font-size: 22px;
+    }
+    .left-content p {
+        font-size: 13px;
+        line-height: 20px;
+        margin-top: 10px;
+    }
+    .buttons-content {
+        gap: 10px;
+        margin-top: 18px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .left-btn {
+        width: 120px;
+        height: 40px;
+        font-size: 13px;
+    }
+    .watch-video {
+        gap: 8px;
+    }
+    .play-btn {
+        width: 40px;
+        height: 40px;
+    }
+    .play-btn i {
+        font-size: 15px;
+    }
+    .watch-video span {
+        font-size: 13px;
+    }
+
+    .right-content {
+        width: 200px;
+        height: 240px;
+        margin-top: 18px;
+    }
+    .card1 {
+        width: 90px;
+        height: 36px;
+        top: 70px;
+        left: -8px;
+        padding: 3px 6px;
+        border-radius: 10px;
+        gap: 3px;
+    }
+    .card1 i {
+        width: 20px;
+        height: 20px;
+        font-size: 8px;
+        border-radius: 6px;
+    }
+    .card1 h3 {
+        font-size: 9px;
+    }
+    .card1 p {
+        font-size: 7px;
+    }
+    .card2 {
+        width: 110px;
+        height: 40px;
+        top: 125px;
+        right: -2px;
+        padding: 3px 6px;
+        border-radius: 10px;
+        gap: 3px;
+    }
+    .card2 i {
+        width: 20px;
+        height: 20px;
+        font-size: 8px;
+        border-radius: 6px;
+    }
+    .card2 h3 {
+        font-size: 9px;
+    }
+    .card2 p {
+        font-size: 7px;
+    }
+    .card3 {
+        width: 110px;
+        height: 56px;
+        bottom: 0;
+        left: -2px;
+        padding: 4px 6px;
+        border-radius: 10px;
+        gap: 3px;
+    }
+    .card3 .profile {
+        width: 22px;
+        height: 22px;
+    }
+    .card3 h3 {
+        font-size: 9px;
+    }
+    .card3 p {
+        font-size: 7px;
+    }
+    .card3 button {
+        width: 42px;
+        height: 16px;
+        font-size: 7px;
+        border-radius: 16px;
+        margin-top: 2px;
+    }
+    .chart-icon {
+        width: 24px;
+        height: 24px;
+        top: 10px;
+        right: 0;
+        border-radius: 8px;
+    }
+    .chart-icon i {
+        font-size: 10px;
+    }
+
+    .success-heading h2 {
+        font-size: 18px;
+    }
+    .stat-box h3 {
+        font-size: 32px;
+    }
+    .stat-box span {
+        font-size: 14px;
+    }
+
+    .section-title h2 {
+        font-size: 18px;
+    }
+    .section-title p {
+        font-size: 13px;
+    }
+    .feature-card h3 {
+        font-size: 16px;
+    }
+    .feature-card p {
+        font-size: 12px;
+    }
+
+    .totc-card {
+        height: 180px;
+    }
+    .card-content h3 {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+    .card-content a {
+        width: 120px;
+        height: 38px;
+        font-size: 12px;
+    }
+
+    .classroom-text h2 {
+        font-size: 19px;
+        line-height: 28px;
+    }
+    .classroom-text p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+    .classroom-image {
+        height: 160px;
+    }
+    .classroom-image .play-btn {
+        width: 40px;
+        height: 40px;
+    }
+    .classroom-image .play-btn i {
+        font-size: 15px;
+    }
+
+    .classroom-right h2 {
+        font-size: 19px;
+    }
+    .ui-feature p {
+        font-size: 13px;
+    }
+    .video-layout {
+        grid-template-columns: 60px 40px 40px;
+        grid-template-rows: 48px 40px 32px;
+        gap: 3px;
+    }
+    .btn-present,
+    .btn-call {
+        padding: 6px 12px;
+        font-size: 10px;
+    }
+
+    .tools-content h2 {
+        font-size: 19px;
+    }
+    .tools-content p {
+        font-size: 13px;
+    }
+    .tools-image img {
+        width: 180px;
+    }
+
+    .assessment-right h2 {
+        font-size: 19px;
+    }
+    .assessment-right p {
+        font-size: 13px;
+    }
+    .quiz-card h3 {
+        font-size: 15px;
+    }
+
+    .class-management-content h2 {
+        font-size: 19px;
+    }
+    .class-management-content p {
+        font-size: 13px;
+    }
+
+    .discussion-content h2 {
+        font-size: 19px;
+    }
+    .discussion-content p {
+        font-size: 13px;
+    }
+    .discussion-left {
+        height: 220px;
+    }
+    .back-window {
+        width: 180px;
+        height: 100px;
+    }
+    .discussion-card {
+        width: 160px;
+        padding: 8px;
+        margin-top: -32px;
+        margin-left: 6px;
+        border-radius: 12px;
+    }
+    .discussion-icon {
+        width: 26px;
+        height: 26px;
+        left: -10px;
+        top: 10px;
+    }
+    .discussion-icon i {
+        font-size: 11px;
+    }
+    .discussion-images img {
+        width: 44px;
+        height: 44px;
+    }
+    .discussion-images {
+        gap: 8px;
+    }
+    .discussion-bottom h3 {
+        font-size: 12px;
+    }
+    .discussion-bottom p {
+        font-size: 10px;
+    }
+    .discussion-bottom button {
+        padding: 4px 10px;
+        font-size: 10px;
+    }
+}
+
+/* ---------- 360px ---------- */
+@media (max-width: 360px) {
+    .navbar {
+        padding: 0 10px;
+        height: 50px;
+    }
+    .logo {
+        width: 70px;
+        height: 36px;
+    }
+    .logo .diamond {
+        width: 18px;
+        height: 18px;
+        top: 9px;
+        border-width: 2px;
+    }
+    .logo h1 {
+        font-size: 14px;
+        margin-left: 6px;
+    }
+    .login,
+    .signup {
+        width: 44px;
+        height: 24px;
+        font-size: 9px;
+        border-radius: 20px;
+    }
+    .buttons {
+        gap: 4px;
+    }
+    .menu-toggle {
+        font-size: 16px;
+    }
+
+    .navbar .nav-links {
+        width: 160px;
+        gap: 12px;
+        padding: 20px 10px;
+    }
+    .navbar .nav-links li a {
+        font-size: 14px;
+    }
+
+    .container-content {
+        padding: 66px 8px 16px;
+    }
+    .left-content h1 {
+        font-size: 20px;
+    }
+    .left-content p {
+        font-size: 12px;
+        line-height: 18px;
+        margin-top: 8px;
+    }
+    .buttons-content {
+        gap: 8px;
+        margin-top: 14px;
+    }
+    .left-btn {
+        width: 100px;
+        height: 36px;
+        font-size: 12px;
+    }
+    .play-btn {
+        width: 34px;
+        height: 34px;
+    }
+    .play-btn i {
+        font-size: 12px;
+    }
+    .watch-video span {
+        font-size: 12px;
+    }
+
+    .right-content {
+        width: 170px;
+        height: 200px;
+        margin-top: 16px;
+    }
+    .card1 {
+        width: 76px;
+        height: 30px;
+        top: 60px;
+        left: -6px;
+        padding: 2px 4px;
+        gap: 2px;
+        border-radius: 8px;
+    }
+    .card1 i {
+        width: 16px;
+        height: 16px;
+        font-size: 6px;
+        border-radius: 4px;
+    }
+    .card1 h3 {
+        font-size: 8px;
+    }
+    .card1 p {
+        font-size: 6px;
+    }
+    .card2 {
+        width: 90px;
+        height: 34px;
+        top: 105px;
+        right: -2px;
+        padding: 2px 4px;
+        border-radius: 8px;
+        gap: 2px;
+    }
+    .card2 i {
+        width: 16px;
+        height: 16px;
+        font-size: 6px;
+        border-radius: 4px;
+    }
+    .card2 h3 {
+        font-size: 8px;
+    }
+    .card2 p {
+        font-size: 6px;
+    }
+    .card3 {
+        width: 90px;
+        height: 46px;
+        bottom: 0;
+        left: -2px;
+        padding: 4px 4px;
+        border-radius: 8px;
+        gap: 2px;
+    }
+    .card3 .profile {
+        width: 18px;
+        height: 18px;
+    }
+    .card3 h3 {
+        font-size: 8px;
+    }
+    .card3 p {
+        font-size: 6px;
+    }
+    .card3 button {
+        width: 34px;
+        height: 14px;
+        font-size: 6px;
+        border-radius: 12px;
+        margin-top: 2px;
+    }
+    .chart-icon {
+        width: 20px;
+        height: 20px;
+        top: 8px;
+        right: 0;
+        border-radius: 6px;
+    }
+    .chart-icon i {
+        font-size: 8px;
+    }
+
+    .success-heading h2 {
+        font-size: 16px;
+    }
+    .stat-box h3 {
+        font-size: 28px;
+    }
+    .stat-box span {
+        font-size: 12px;
+    }
+
+    .section-title h2 {
+        font-size: 16px;
+    }
+    .section-title p {
+        font-size: 12px;
+    }
+    .feature-card h3 {
+        font-size: 14px;
+    }
+    .feature-card p {
+        font-size: 11px;
+    }
+
+    .totc-card {
+        height: 150px;
+    }
+    .card-content h3 {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+    .card-content a {
+        width: 100px;
+        height: 32px;
+        font-size: 11px;
+    }
+
+    .classroom-text h2 {
+        font-size: 17px;
+        line-height: 24px;
+    }
+    .classroom-text p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .classroom-image {
+        height: 140px;
+    }
+    .classroom-image .play-btn {
+        width: 34px;
+        height: 34px;
+    }
+    .classroom-image .play-btn i {
+        font-size: 13px;
+    }
+
+    .classroom-right h2 {
+        font-size: 17px;
+    }
+    .ui-feature p {
+        font-size: 12px;
+    }
+    .video-layout {
+        grid-template-columns: 50px 34px 34px;
+        grid-template-rows: 40px 34px 26px;
+        gap: 2px;
+    }
+    .btn-present,
+    .btn-call {
+        padding: 4px 10px;
+        font-size: 9px;
+    }
+
+    .tools-content h2 {
+        font-size: 17px;
+    }
+    .tools-content p {
+        font-size: 12px;
+    }
+    .tools-image img {
+        width: 150px;
+    }
+
+    .assessment-right h2 {
+        font-size: 17px;
+    }
+    .assessment-right p {
+        font-size: 12px;
+    }
+    .quiz-card h3 {
+        font-size: 13px;
+    }
+
+    .class-management-content h2 {
+        font-size: 17px;
+    }
+    .class-management-content p {
+        font-size: 12px;
+    }
+
+    .discussion-content h2 {
+        font-size: 17px;
+    }
+    .discussion-content p {
+        font-size: 12px;
+    }
+    .discussion-left {
+        height: 190px;
+    }
+    .back-window {
+        width: 150px;
+        height: 80px;
+    }
+    .discussion-card {
+        width: 130px;
+        padding: 6px;
+        margin-top: -28px;
+        margin-left: 4px;
+        border-radius: 10px;
+    }
+    .discussion-icon {
+        width: 22px;
+        height: 22px;
+        left: -8px;
+        top: 8px;
+    }
+    .discussion-icon i {
+        font-size: 9px;
+    }
+    .discussion-images img {
+        width: 36px;
+        height: 36px;
+    }
+    .discussion-images {
+        gap: 6px;
+    }
+    .discussion-bottom h3 {
+        font-size: 10px;
+    }
+    .discussion-bottom p {
+        font-size: 8px;
+    }
+    .discussion-bottom button {
+        padding: 2px 8px;
+        font-size: 8px;
+    }
+}
